@@ -1,0 +1,11 @@
+{
+  "name": "quickoftenbuddy",
+  "version": "0.1.0",
+  "description": "Empowering Warriors with ICE Support",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {}
+}

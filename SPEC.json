@@ -1,0 +1,15 @@
+{
+  "name": "QuickOftenBuddy",
+  "tagline": "Empowering Warriors with ICE Support",
+  "problem": "Providing emotional support and coping strategies for individuals struggling with Ice Out Season anxiety in Minnesota.",
+  "features": [
+    "Calming conversations",
+    "Ice weather forecasts",
+    "Community resources"
+  ],
+  "tech": "Node.js",
+  "files": [
+    "index.js",
+    "database.js"
+  ]
+}
